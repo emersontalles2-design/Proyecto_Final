@@ -47,3 +47,4 @@ flowchart LR
 - Se sustituyeron los textos y las imágenes generados con IA para la PEC 3 por mis datos e imágenes reales.
 - Se cambiaron algunos iconos por iconos de la biblioteca Remix Icon.
 - Se modificó el menú: se eliminaron el texto «[DISPONIBLE] Contactar» y el icono que lo acompañaba.
+- Se utilizó Claude como apoyo para implementar algunos efectos `hover` en CSS y para corregir errores al crear la validación del formulario en `js/contacto.js`.
