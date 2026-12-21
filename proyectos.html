@@ -104,7 +104,7 @@
                 <span
                   aria-live="polite"
                   class="projects__catalog-header-label--count"
-                  data-visible-project-count
+                  id="project-count"
                 >7</span>
                 <span class="projects__catalog-header-label--count-description">proyectos entregados</span>
               </div>
@@ -113,14 +113,13 @@
           <div
             aria-label="Filtrar proyectos"
             class="projects__filter-bar"
-            data-project-filters
             role="group"
           >
             <button
               aria-controls="projects-grid"
               aria-pressed="true"
               class="projects__filter-button"
-              data-project-filter="all"
+              id="filter-all"
               type="button"
             >
               <span>Todos</span>
@@ -130,7 +129,7 @@
               aria-controls="projects-grid"
               aria-pressed="false"
               class="projects__filter-button"
-              data-project-filter="automation"
+              id="filter-automation"
               type="button"
             >
               <span>Automatización &amp; Procesos</span>
@@ -140,7 +139,7 @@
               aria-controls="projects-grid"
               aria-pressed="false"
               class="projects__filter-button"
-              data-project-filter="bi"
+              id="filter-bi"
               type="button"
             >
               <span>Dashboards &amp; BI</span>
@@ -150,7 +149,7 @@
               aria-controls="projects-grid"
               aria-pressed="false"
               class="projects__filter-button"
-              data-project-filter="python"
+              id="filter-python"
               type="button"
             >
               <span>Python &amp; Scripts</span>
@@ -160,7 +159,7 @@
               aria-controls="projects-grid"
               aria-pressed="false"
               class="projects__filter-button"
-              data-project-filter="sap"
+              id="filter-sap"
               type="button"
             >
               <span>Integración SAP</span>
@@ -168,365 +167,7 @@
             </button>
           </div>
           <!-- Proyectos -->
-          <div class="projects__catalog-grid" id="projects-grid">
-            <article
-              class="projects__card--layout"
-              data-project-categories="automation sap"
-            >
-              <div class="projects__card-content-row">
-                <img
-                  alt="Automatización de la Base de Clientes"
-                  class="projects__card-content-image"
-                  decoding="async"
-                  loading="lazy"
-                  src="media/projects/client-base-flow.png"/>
-                <div class="projects__card-content-decoration">
-                </div>
-                <span
-                  class="projects__card-content-label">#01 · LOGÍSTICA &amp; ERP</span>
-              </div>
-              <div class="projects__card-content-column">
-                <div class="projects__card-content-column--description">
-                  <div class="projects__card-content-row--technology-stack">
-                    <span
-                      class="projects__card-content-label--technology-stack">VBA · API Geocode · SAP · RoadNet</span>
-                    <i
-                      aria-hidden="true"
-                      class="ri-route-line projects__card-content-image--technology-icon"
-                      ></i>
-                  </div>
-                  <h2
-                    class="projects__card-content-heading">
-                    Automatización de la Base de Clientes
-                  </h2>
-                  <p
-                    class="projects__card-content-text">
-                    <span class="projects__card-content-label--solution">Solución:</span>
-                    Obtención de coordenadas geográficas vía API, layout
-                    estructurado e importación directa al sistema de ruteo
-                    RoadNet integrado al ERP SAP.
-                  </p>
-                </div>
-                <div class="projects__card-content-panel">
-                  <span
-                    class="projects__card-content-label--impact-heading">Métrica / Impacto</span>
-                  <p class="projects__card-content-text--impact">
-                    100% automatizado · Reducción significativa de tiempo
-                    operativo y rutas optimizadas.
-                  </p>
-                </div>
-                <div class="projects__card-content-row--tools">
-                  <span class="projects__card-content-label--tool">Excel Online / VBA</span>
-                </div>
-              </div>
-            </article>
-            <article
-              class="projects__card--layout"
-              data-project-categories="automation bi"
-            >
-              <div class="projects__card-content-row">
-                <img
-                  alt="Dashboard de Producción de Hornos"
-                  class="projects__card-content-image"
-                  decoding="async"
-                  loading="lazy"
-                  src="media/projects/kiln-daily-report.png"/>
-                <div class="projects__card-content-decoration">
-                </div>
-                <span
-                  class="projects__card-content-label">#02 · INDUSTRIA PESADA</span>
-              </div>
-              <div class="projects__card-content-column">
-                <div class="projects__card-content-column--description">
-                  <div class="projects__card-content-row--technology-stack">
-                    <span
-                      class="projects__card-content-label--technology-stack">Power BI · AVEVA PI · Figma</span>
-                    <i
-                      aria-hidden="true"
-                      class="ri-building-2-line projects__card-content-image--technology-icon"
-                      ></i>
-                  </div>
-                  <h2
-                    class="projects__card-content-heading">
-                    Dashboard de Producción de Hornos
-                  </h2>
-                  <p
-                    class="projects__card-content-text">
-                    <span class="projects__card-content-label--solution">Solución:</span>
-                    Daily report industrial con seguimiento de KPIs de
-                    productividad, confiabilidad, horas trabajadas y tasa de
-                    sustitución por combustibles alternativos.
-                  </p>
-                </div>
-                <div class="projects__card-content-panel">
-                  <span
-                    class="projects__card-content-label--impact-heading">Métrica / Impacto</span>
-                  <p class="projects__card-content-text--impact">
-                    Monitorización continua en tiempo real · Indicadores
-                    críticos de MTBF.
-                  </p>
-                </div>
-                <div class="projects__card-content-row--tools">
-                  <span class="projects__card-content-label--tool">Power Automate</span>
-                </div>
-              </div>
-            </article>
-            <article
-              class="projects__card--layout"
-              data-project-categories="automation python"
-            >
-              <div class="projects__card-content-row">
-                <img
-                  alt="Extractor de Datos de Facturas en PDF"
-                  class="projects__card-content-image"
-                  decoding="async"
-                  loading="lazy"
-                  src="media/projects/invoice-desktop.png"/>
-                <div class="projects__card-content-decoration">
-                </div>
-                <span
-                  class="projects__card-content-label">#03 · PYTHON APPS</span>
-              </div>
-              <div class="projects__card-content-column">
-                <div class="projects__card-content-column--description">
-                  <div class="projects__card-content-row--technology-stack">
-                    <span
-                      class="projects__card-content-label--technology-stack">Python · CustomTkinter · Flask · Pandas</span>
-                    <i
-                      aria-hidden="true"
-                      class="ri-code-line projects__card-content-image--technology-icon"
-                      ></i>
-                  </div>
-                  <h2
-                    class="projects__card-content-heading">
-                    Extractor de Datos de Facturas en PDF
-                  </h2>
-                  <p
-                    class="projects__card-content-text">
-                    <span class="projects__card-content-label--solution">Solución:</span>
-                    Extracción y estructuración automática de datos de facturas
-                    de energía en PDF, con dashboard analítico, gestión de
-                    parámetros, budget y remuneración mFRR (.exe local y web).
-                  </p>
-                </div>
-                <div class="projects__card-content-panel">
-                  <span
-                    class="projects__card-content-label--impact-heading">Métrica / Impacto</span>
-                  <p class="projects__card-content-text--impact">
-                    Procesamiento automatizado de facturas por lotes ·
-                    Eliminación de errores manuales.
-                  </p>
-                </div>
-                <div class="projects__card-content-row--tools">
-                  <span class="projects__card-content-label--tool">Pdfplumber</span>
-                </div>
-              </div>
-            </article>
-            <article
-              class="projects__card--layout"
-              data-project-categories="automation bi"
-            >
-              <div class="projects__card-content-row">
-                <img
-                  alt="Evaluación para Certificación Operacional PEOC"
-                  class="projects__card-content-image"
-                  decoding="async"
-                  loading="lazy"
-                  src="media/projects/peoc-flow.png"/>
-                <div class="projects__card-content-decoration">
-                </div>
-                <span
-                  class="projects__card-content-label">#04 · OPERACIONES &amp; RRHH</span>
-              </div>
-              <div class="projects__card-content-column">
-                <div class="projects__card-content-column--description">
-                  <div class="projects__card-content-row--technology-stack">
-                    <span
-                      class="projects__card-content-label--technology-stack">Forms · Power Automate · Power BI</span>
-                    <i
-                      aria-hidden="true"
-                      class="ri-verified-badge-fill projects__card-content-image--technology-icon"
-                      ></i>
-                  </div>
-                  <h2
-                    class="projects__card-content-heading">
-                    Evaluación para Certificación Operacional (PEOC)
-                  </h2>
-                  <p
-                    class="projects__card-content-text">
-                    <span class="projects__card-content-label--solution">Solución:</span>
-                    Recolección automatizada de respuestas, aplicación de
-                    criterios de evaluación con cálculo de puntuación y envío
-                    inmediato del informe individual a cada operador de planta.
-                  </p>
-                </div>
-                <div class="projects__card-content-panel">
-                  <span
-                    class="projects__card-content-label--impact-heading">Métrica / Impacto</span>
-                  <p class="projects__card-content-text--impact">
-                    Flujo 100% sin fricción · Feedback instantáneo para la
-                    operación de fábrica.
-                  </p>
-                </div>
-                <div class="projects__card-content-row--tools">
-                  <span class="projects__card-content-label--tool">Outlook Auto</span>
-                </div>
-              </div>
-            </article>
-            <article
-              class="projects__card--layout"
-              data-project-categories="bi"
-            >
-              <div class="projects__card-content-row">
-                <img
-                  alt="Reporte de Waste Heat Recovery WHR"
-                  class="projects__card-content-image"
-                  decoding="async"
-                  loading="lazy"
-                  src="media/projects/whr-report.png"/>
-                <div class="projects__card-content-decoration">
-                </div>
-                <span
-                  class="projects__card-content-label">#05 · EFICIENCIA ENERGÉTICA</span>
-              </div>
-              <div class="projects__card-content-column">
-                <div class="projects__card-content-column--description">
-                  <div class="projects__card-content-row--technology-stack">
-                    <span
-                      class="projects__card-content-label--technology-stack">AVEVA PI System · Power BI · DAX</span>
-                    <i
-                      aria-hidden="true"
-                      class="ri-leaf-line projects__card-content-image--technology-icon"
-                      ></i>
-                  </div>
-                  <h2
-                    class="projects__card-content-heading">
-                    Reporte de Waste Heat Recovery (WHR)
-                  </h2>
-                  <p
-                    class="projects__card-content-text">
-                    <span class="projects__card-content-label--solution">Solución:</span>
-                    Informe digital y analítico de energía recuperada del
-                    proceso industrial, con visión de evolución mensual y
-                    acumulado anual consolidado.
-                  </p>
-                </div>
-                <div class="projects__card-content-panel">
-                  <span
-                    class="projects__card-content-label--impact-heading">Métrica / Impacto</span>
-                  <p class="projects__card-content-text--impact">
-                    Telemetría industrial precisa · Trazabilidad de eficiencia
-                    energética.
-                  </p>
-                </div>
-                <div class="projects__card-content-row--tools">
-                  <span class="projects__card-content-label--tool">Power Query</span>
-                </div>
-              </div>
-            </article>
-            <article
-              class="projects__card--layout"
-              data-project-categories="automation"
-            >
-              <div class="projects__card-content-row">
-                <img
-                  alt="Automatización de Reportes por Correo"
-                  class="projects__card-content-image"
-                  decoding="async"
-                  loading="lazy"
-                  src="media/projects/email-report.png"/>
-                <div class="projects__card-content-decoration">
-                </div>
-                <span
-                  class="projects__card-content-label">#06 · RPA &amp; PIPELINES</span>
-              </div>
-              <div class="projects__card-content-column">
-                <div class="projects__card-content-column--description">
-                  <div class="projects__card-content-row--technology-stack">
-                    <span
-                      class="projects__card-content-label--technology-stack">Power Automate · Outlook · PDF Services</span>
-                    <i
-                      aria-hidden="true"
-                      class="ri-mail-check-line projects__card-content-image--technology-icon"
-                      ></i>
-                  </div>
-                  <h2
-                    class="projects__card-content-heading">
-                    Automatización de Reportes por Correo
-                  </h2>
-                  <p
-                    class="projects__card-content-text">
-                    <span class="projects__card-content-label--solution">Solución:</span>
-                    Distribución automatizada de informes diarios de KPIs
-                    operacionales directamente a gerentes y equipos de turno con
-                    PDF generado y adjuntado dinámicamente.
-                  </p>
-                </div>
-                <div class="projects__card-content-panel">
-                  <span
-                    class="projects__card-content-label--impact-heading">Métrica / Impacto</span>
-                  <p class="projects__card-content-text--impact">
-                    Cero retrasos en envíos · Información disponible antes del
-                    inicio de turno.
-                  </p>
-                </div>
-                <div class="projects__card-content-row--tools">
-                  <span class="projects__card-content-label--tool">Automated Flow</span>
-                </div>
-              </div>
-            </article>
-            <article
-              class="projects__card--layout"
-              data-project-categories="bi sap"
-            >
-              <div class="projects__card-content-row">
-                <img
-                  alt="Dashboards de Activos Fijos Fixed Assets"
-                  class="projects__card-content-image"
-                  decoding="async"
-                  loading="lazy"
-                  src="media/projects/fixed-assets-dashboard.png"/>
-                <div class="projects__card-content-decoration">
-                </div>
-                <span
-                  class="projects__card-content-label">#07 · AUDITORÍA &amp; SAP</span>
-              </div>
-              <div class="projects__card-content-column">
-                <div class="projects__card-content-column--description">
-                  <div class="projects__card-content-row--technology-stack">
-                    <span
-                      class="projects__card-content-label--technology-stack">Power BI · ERP SAP · Excel Online · DAX</span>
-                    <i
-                      aria-hidden="true"
-                      class="ri-bank-line projects__card-content-image--technology-icon"
-                      ></i>
-                  </div>
-                  <h2
-                    class="projects__card-content-heading">
-                    Dashboards de Activos Fijos (Fixed Assets)
-                  </h2>
-                  <p
-                    class="projects__card-content-text">
-                    <span class="projects__card-content-label--solution">Solución:</span>
-                    Paneles gerenciales para control patrimonial de activos
-                    fijos y planificación estratégica de materiales en la cadena
-                    industrial integrada a SAP.
-                  </p>
-                </div>
-                <div class="projects__card-content-panel">
-                  <span
-                    class="projects__card-content-label--impact-heading">Métrica / Impacto</span>
-                  <p class="projects__card-content-text--impact">
-                    Visibilidad patrimonial total · Auditoría y conciliación en
-                    minutos.
-                  </p>
-                </div>
-                <div class="projects__card-content-row--tools">
-                  <span class="projects__card-content-label--tool">Asset BI</span>
-                </div>
-              </div>
-            </article>
-          </div>
+          <div class="projects__catalog-grid" id="projects-grid"></div>
           <!-- Contacto -->
           <section class="projects__call-to-action">
             <div class="projects__call-to-action-decoration">

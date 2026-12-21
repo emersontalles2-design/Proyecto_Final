@@ -29,6 +29,7 @@
     <meta content="#020617" name="theme-color" />
     <link href="media/favicon.svg" rel="icon" />
     <link href="css/index.css" rel="stylesheet" />
+    <script defer src="js/contacto.js"></script>
   </head>
   <body
     data-page="contacto"
@@ -192,6 +193,7 @@
                 action="mailto:emersontalles2@gmail.com?subject=Consulta%20de%20proyecto"
                 class="contact__channels-form"
                 enctype="text/plain"
+                id="contact-form"
                 method="post">
                 <div class="contact__channels-grid">
                   <div class="contact__channels-column--form-field">
@@ -205,6 +207,10 @@
                       placeholder="Ej: Lucas Ferreira"
                       required
                       type="text"/>
+                    <span
+                      class="contact__form-error"
+                      id="nome-error"
+                    ></span>
                   </div>
                   <div class="contact__channels-column--form-field">
                     <label class="contact__channels-field-label" for="email"
@@ -217,6 +223,10 @@
                       placeholder="tu.nombre@empresa.com"
                       required
                       type="email"/>
+                    <span
+                      class="contact__form-error"
+                      id="email-error"
+                    ></span>
                   </div>
                 </div>
                 <div class="contact__channels-column--form-field">
@@ -243,6 +253,10 @@
                       Consultoría y Auditoría de Datos
                     </option>
                   </select>
+                  <span
+                    class="contact__form-error"
+                    id="tipo_projeto-error"
+                  ></span>
                 </div>
                 <div class="contact__channels-column--form-field">
                   <label class="contact__channels-field-label" for="mensagem"
@@ -253,8 +267,11 @@
                     name="mensagem"
                     placeholder="Describe brevemente el objetivo, plazo estimado o requisitos técnicos..."
                     required
-                    rows="4">
-                  </textarea>
+                    rows="4"></textarea>
+                  <span
+                    class="contact__form-error"
+                    id="mensagem-error"
+                  ></span>
                 </div>
                 <button class="contact__channels-button" type="submit">
                   <span>Enviar mensaje</span>

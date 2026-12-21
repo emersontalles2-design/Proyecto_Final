@@ -18,6 +18,11 @@
 
 Las clases siguen principalmente BEM, con bloques específicos por página (`home`, `profile`, `projects` y `contact`) y estilos compartidos para la navegación y el pie de página.
 
+## JavaScript
+
+- `js/proyectos.js`: genera las tarjetas del catálogo desde los datos de cada proyecto y permite filtrarlas por categoría. También actualiza el contador de resultados.
+- `js/contacto.js`: valida los campos obligatorios y el formato del correo electrónico, muestra mensajes junto a los campos y enfoca el primer campo inválido. Si el formulario es válido, abre el cliente de correo del visitante mediante `mailto:`.
+
 ## Navegación entre páginas
 
 La cabecera, el menú móvil y el pie de página permiten navegar entre las cuatro páginas:
